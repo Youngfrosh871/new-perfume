@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scentoria — Luxury Fragrances Nigeria</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="ann-bar">🚚 Free Delivery in Lagos on orders above ₦50,000 &nbsp;|&nbsp; 🎁 Free Sample with every order</div>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="#" class="nav-logo">Scent<span>oria</span></a>
+  <ul class="nav-links">
+    <li><a href="new arrivals.html">New Arrivals</a></li>
+    <li><a href="#">Collections</a></li>
+    <li><a href="#">Brands</a></li>
+    <li><a href="#">Gifts</a></li>
+    <li><a href="#">Decants</a></li>
+    <li><a href="#">About</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-icon" title="Search">🔍</button>
+    <button class="nav-icon" id="cartBtn" title="Cart">
+      🛒
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-eyebrow">New Arrival 2025</p>
+    <h1 class="hero-title">Wear Your<br><em>Story</em><br>in Scent.</h1>
+    <p class="hero-sub">Discover over 500 authentic designer and niche fragrances — from Baccarat Rouge to Tom Ford, delivered to your door across Nigeria.</p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="scrollToFeatured()">Shop Now</button>
+      <a href="#" class="btn-ghost">View Collections</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-bottle-scene">
+      <svg class="bottle-svg" viewBox="0 0 200 320" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#e8d5a3;stop-opacity:0.95"/>
+            <stop offset="50%" style="stop-color:#c9a96e;stop-opacity:0.9"/>
+            <stop offset="100%" style="stop-color:#9a7a45;stop-opacity:0.95"/>
+          </linearGradient>
+          <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#2d1f0a"/>
+            <stop offset="100%" style="stop-color:#1a1208"/>
+          </linearGradient>
+          <linearGradient id="liquid" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#c9a96e;stop-opacity:0.4"/>
+            <stop offset="100%" style="stop-color:#9a7a45;stop-opacity:0.7"/>
+          </linearGradient>
+        </defs>
+        <rect x="72" y="30" width="56" height="12" rx="3" fill="url(#capGrad)"/>
+        <rect x="82" y="42" width="36" height="36" rx="2" fill="url(#capGrad)"/>
+        <path d="M 60 78 Q 60 98 48 108 L 40 260 Q 40 278 60 278 L 140 278 Q 160 278 160 260 L 152 108 Q 140 98 140 78 Z" fill="url(#bodyGrad)" opacity="0.85"/>
+        <path d="M 68 108 Q 70 180 72 260" stroke="white" stroke-width="3" fill="none" opacity="0.35" stroke-linecap="round"/>
+        <path d="M 42 210 Q 100 200 158 210 L 158 260 Q 158 275 140 276 L 60 276 Q 42 275 42 260 Z" fill="url(#liquid)"/>
+        <rect x="55" y="145" width="90" height="70" rx="2" fill="rgba(26,18,8,0.75)"/>
+        <text x="100" y="170" text-anchor="middle" font-family="serif" font-size="11" fill="#c9a96e" font-style="italic">Scentoria</text>
+        <line x1="65" y1="177" x2="135" y2="177" stroke="#c9a96e" stroke-width="0.5" opacity="0.5"/>
+        <text x="100" y="192" text-anchor="middle" font-family="sans-serif" font-size="7" fill="rgba(250,246,240,0.7)" letter-spacing="2">EAU DE PARFUM</text>
+        <text x="100" y="206" text-anchor="middle" font-family="sans-serif" font-size="7" fill="rgba(250,246,240,0.5)">100 ml</text>
+        <rect x="38" y="276" width="124" height="10" rx="3" fill="url(#capGrad)" opacity="0.8"/>
+        <rect x="94" y="20" width="12" height="12" rx="6" fill="#c9a96e" opacity="0.7"/>
+        <rect x="99" y="10" width="2" height="12" fill="#c9a96e" opacity="0.5"/>
+      </svg>
+    </div>
+    <div class="hero-glow"></div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="strip">
+  <div class="strip-item">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    100% Authentic Products
+  </div>
+  <div class="strip-item">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+    Nationwide Delivery
+  </div>
+  <div class="strip-item">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    Secure Payments
+  </div>
+  <div class="strip-item">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+    Easy Returns
+  </div>
+</div>
+
+<!-- FEATURED PRODUCTS -->
+<section class="featured" id="featured">
+  <div class="section-head">
+    <p class="section-eyebrow">Curated For You</p>
+    <h2 class="section-title">Featured <em>Fragrances</em></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="men">Men</button>
+    <button class="filter-btn" data-filter="women">Women</button>
+    <button class="filter-btn" data-filter="unisex">Unisex</button>
+    <button class="filter-btn" data-filter="niche">Niche</button>
+    <button class="filter-btn" data-filter="sale">On Sale</button>
+  </div>
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<!-- PROMO BANNER -->
+<div class="promo-banner">
+  <div>
+    <p class="promo-eyebrow">Limited Edition</p>
+    <h2 class="promo-title">The <em>Art of</em><br>Gifting Scent</h2>
+    <p class="promo-text">Elevate your gifting with our bespoke fragrance gift sets — beautifully wrapped and ready to delight. Available for same-day delivery in Lagos.</p>
+    <button class="btn-primary">Shop Gift Sets</button>
+  </div>
+  <div class="promo-right">
+    <div class="promo-circles">
+      <div class="circ circ-1"></div>
+      <div class="circ circ-2"></div>
+      <div class="circ circ-3"></div>
+      <div class="circ-center">Gift<br>Sets<br>✦</div>
+    </div>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="categories">
+  <div class="section-head">
+    <p class="section-eyebrow">Browse By Category</p>
+    <h2 class="section-title">Find Your <em>Signature</em></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="cat-grid">
+    <div class="cat-card">
+      <div class="cat-icon">🌹</div>
+      <div class="cat-info">
+        <div class="cat-name">For Her</div>
+        <div class="cat-count">148 Products</div>
+      </div>
+    </div>
+    <div class="cat-card">
+      <div class="cat-icon">🌊</div>
+      <div class="cat-info">
+        <div class="cat-name">For Him</div>
+        <div class="cat-count">112 Products</div>
+      </div>
+    </div>
+    <div class="cat-card">
+      <div class="cat-icon">✨</div>
+      <div class="cat-info">
+        <div class="cat-name">Unisex</div>
+        <div class="cat-count">87 Products</div>
+      </div>
+    </div>
+    <div class="cat-card">
+      <div class="cat-icon">💎</div>
+      <div class="cat-info">
+        <div class="cat-name">Niche</div>
+        <div class="cat-count">63 Products</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BESTSELLERS -->
+<section class="bestsellers">
+  <div class="section-head">
+    <p class="section-eyebrow">Most Loved</p>
+    <h2 class="section-title">Best <em>Sellers</em></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="bs-grid">
+    <div class="bs-main">
+      <div class="bs-main-glow"></div>
+      <p class="bs-label">#1 Bestseller · Women</p>
+      <h2 class="bs-name">Baccarat<br>Rouge <em>540</em></h2>
+      <p class="bs-desc">The iconic Maison Francis Kurkdjian masterpiece. Jasmine, saffron, amberwood, and fir resin in luminous harmony.</p>
+      <p class="bs-price">₦85,000</p>
+      <button class="btn-primary" onclick="addToCartById(0)">Add to Cart</button>
+    </div>
+    <div class="bs-side">
+      <div class="bs-card">
+        <div class="bs-card-icon">🌿</div>
+        <p class="bs-label">#2 · Unisex</p>
+        <h2 class="bs-name">Oud Wood<br><em>Tom Ford</em></h2>
+        <p class="bs-price">₦72,000</p>
+        <button class="btn-primary" onclick="addToCartById(4)">Add to Cart</button>
+      </div>
+      <div class="bs-card">
+        <div class="bs-card-icon">🔥</div>
+        <p class="bs-label">#3 · Men</p>
+        <h2 class="bs-name">Sauvage<br><em>Dior</em></h2>
+        <p class="bs-price">₦48,000</p>
+        <button class="btn-primary" onclick="addToCartById(1)">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="section-head">
+    <p class="section-eyebrow">Customer Love</p>
+    <h2 class="section-title" style="color:var(--cream)">What People Are <em>Saying</em></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"The Baccarat Rouge I ordered arrived beautifully sealed and smells exactly like the one I tested in Paris. Completely authentic!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">A</div>
+        <div>
+          <div class="testi-name">Adaeze Okonkwo</div>
+          <div class="testi-loc">Lagos, Nigeria</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Fast delivery, great packaging, and the fragrance is 100% original. Will definitely be ordering again. The Sauvage Elixir is everything."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">K</div>
+        <div>
+          <div class="testi-name">Kunle Adeyemi</div>
+          <div class="testi-loc">Abuja, Nigeria</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"I've been buying from them for 2 years. Best place in Nigeria for genuine niche fragrances. The decant service is also a game changer!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">F</div>
+        <div>
+          <div class="testi-name">Fatima Bello</div>
+          <div class="testi-loc">Kano, Nigeria</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="section-head">
+    <p class="section-eyebrow">Stay In The Loop</p>
+    <h2 class="section-title">Join the <em>Inner Circle</em></h2>
+    <div class="section-line"></div>
+  </div>
+  <p class="newsletter-sub">Get early access to new arrivals, exclusive offers, and expert fragrance guides — delivered straight to your inbox.</p>
+  <div class="newsletter-form">
+    <input type="email" placeholder="Your email address">
+    <button>Subscribe</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">Scent<span>oria</span></a>
+      <p class="footer-tagline">Nigeria's premier destination for authentic designer and niche fragrances. Every bottle is 100% genuine, every scent a story.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link">𝕏</a>
+        <a href="#" class="social-link">ig</a>
+        <a href="#" class="social-link">fb</a>
+        <a href="#" class="social-link">▶</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">Gift Sets</a></li>
+        <li><a href="#">Decants</a></li>
+        <li><a href="#">Sale</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Brands</h4>
+      <ul>
+        <li><a href="#">Dior</a></li>
+        <li><a href="#">Tom Ford</a></li>
+        <li><a href="#">Creed</a></li>
+        <li><a href="#">Maison MFK</a></li>
+        <li><a href="#">Xerjoff</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="#">Track Order</a></li>
+        <li><a href="#">Returns Policy</a></li>
+        <li><a href="#">Authenticity</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 Scentoria Nigeria. All rights reserved.</p>
+    <div class="footer-pay">
+      <span class="pay-badge">Paystack</span>
+      <span class="pay-badge">Bank Transfer</span>
+      <span class="pay-badge">Cash on Delivery</span>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <span class="cart-title">Your Cart</span>
+    <button class="cart-close" onclick="toggleCart()">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-subtotal">
+      <span class="cart-subtotal-label">Subtotal</span>
+      <span class="cart-subtotal-price" id="cartTotal">₦0</span>
+    </div>
+    <p class="cart-note">Shipping calculated at checkout. Free delivery in Lagos above ₦50,000.</p>
+    <button class="btn-checkout">Proceed to Checkout</button>
+    <button class="btn-ghost" style="width:100%;text-align:center;" onclick="toggleCart()">Continue Shopping</button>
+  </div>
+</div>
+
+<!-- TOAST NOTIFICATION -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
